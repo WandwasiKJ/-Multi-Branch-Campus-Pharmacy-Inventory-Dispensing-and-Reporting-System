@@ -7,7 +7,7 @@
 |           | Megan     | implemented medicine class                                                | medicine.py                          | creation of medicine class |
 | 21/11/2026          | Megan          | created and  updated  database                                                                          | view_database.py                                     | creation of  database                           |
 |           |           |                                                                           |                           test_database.py           |                                |
-|           |           | updating the dipensing section of tkinter                                                                          | main.py                                     |                                      |
+|           |           | updating the dipensing section of tkinter.                                                                          | main.py                                     |                                      |
 |           |           |                                                                           |                                      | hdjej                                           |
 |           |           |                                                                           |                                      | knfjnen                                                |
 |           |           |                                                                           |                                      | jcnjdnne                                                       |
