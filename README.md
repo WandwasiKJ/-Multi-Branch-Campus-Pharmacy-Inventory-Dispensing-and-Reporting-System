@@ -91,7 +91,9 @@ The SQLite database is stored at `data/pharmacy.db`. The `--seed` option initial
 2. Register each pharmacy branch.
 3. Receive stock into the appropriate branch.
 4. Create prescriptions with their medicine lines.
-5. Select a pending prescription in **Dispensing** and confirm dispensing.
+5. In **Dispensing**, select a pending prescription and confirm dispensing.
+   This deducts the medicine quantities from that branch's stock and updates
+   the prescription status.
 6. Review **Low Stock Reports**, optionally filtering by branch, to identify stock that needs replenishment.
 
 For controlled medicines, dispensing requires an active record for the prescription's prescriber in `authorised_prescribers`. The demo seed data includes fictional authorized and inactive prescribers.

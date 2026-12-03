@@ -1196,12 +1196,15 @@ class PharmacyApp:
         ).pack(anchor="e", pady=8)
 
         # Previously saved prescriptions
+        prescriptions_header = tk.Frame(self.content, bg="white")
+        prescriptions_header.pack(fill="x", pady=(12, 5))
+
         tk.Label(
-            self.content,
+            prescriptions_header,
             text="Saved Prescriptions",
             font=("Arial", 14, "bold"),
             bg="white"
-        ).pack(anchor="w", pady=(12, 5))
+        ).pack(side="left", anchor="w")
 
         self.prescription_table = ttk.Treeview(
             self.content,
@@ -1427,12 +1430,26 @@ class PharmacyApp:
         for widget in self.content.winfo_children():
             widget.destroy()
 
+        dispensing_header = tk.Frame(self.content, bg="white")
+        dispensing_header.pack(fill="x", pady=(0, 10))
+
         tk.Label(
-            self.content,
+            dispensing_header,
             text="Medicine Dispensing",
             font=("Arial", 20, "bold"),
             bg="white"
-        ).pack(anchor="w", pady=(0, 15))
+        ).pack(side="left", anchor="w")
+
+        tk.Button(
+            dispensing_header,
+            text="Dispense Selected Prescription",
+            command=self.dispense_selected_prescription,
+            bg="#2E7D32",
+            fg="white",
+            font=("Arial", 11, "bold"),
+            padx=15,
+            pady=7
+        ).pack(side="right")
 
         tk.Label(
             self.content,
@@ -1545,18 +1562,6 @@ class PharmacyApp:
         self.dispensing_lines_table.pack(
             fill="both", expand=True, pady=5
         )
-
-        # Dispense button
-        tk.Button(
-            self.content,
-            text="Dispense Selected Prescription",
-            command=self.dispense_selected_prescription,
-            bg="#2E7D32",
-            fg="white",
-            font=("Arial", 11, "bold"),
-            padx=15,
-            pady=8
-        ).pack(anchor="e", pady=5)
 
         self.refresh_pending_prescriptions()
 
